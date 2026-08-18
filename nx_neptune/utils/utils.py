@@ -45,7 +45,7 @@ _LITERAL_NAME_RE = re.compile(r"^[a-zA-Z0-9][a-zA-Z0-9._:/\-]*\Z")
 class SqlValueKind(Enum):
     """Kinds of caller-supplied SQL values, each mapped to (regex, error label).
 
-    Used by :func:`_validate_sql_value` to pick the pattern to match and the
+    Used by :func:`_validate_value` to pick the pattern to match and the
     label to report on failure.
     """
 
