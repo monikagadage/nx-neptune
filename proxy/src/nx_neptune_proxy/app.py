@@ -39,7 +39,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("nx_neptune_proxy")
 
-# --- Proxy access token (per-run bearer token, distinct from AWS credentials) ---
+# --- Proxy access token (per-run bearer token) ---
 # Printed directly to stdout (not through the structured logger) so it never
 # ends up in aggregated/forwarded logs. Only a caller with access to this
 # process's own console output, or the bundled UI (which receives it via
